@@ -1,2 +1,2 @@
-# gymlogx-privacy
-Privacy Policy GymLogX - Training Journal
+# gymbuilder-privacy
+Privacy Policy Gym Builder
